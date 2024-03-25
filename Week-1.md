@@ -17,7 +17,7 @@ Ik heb de html en css getest op de website van can I use
 
 ### CSS
 
-### flexbox
+### flex box
 <img width="483" alt="Scherm­afbeelding 2024-03-25 om 11 18 35" src="https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/assets/144008863/635f8f9c-df1f-4f7d-848e-2053ab256d97">
 
 ### transition
