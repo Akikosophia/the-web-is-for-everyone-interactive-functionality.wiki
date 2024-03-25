@@ -10,11 +10,10 @@ Ik heb de html en css getest op de website van can I use
 <img width="675" alt="Scherm­afbeelding 2024-03-25 om 10 53 29" src="https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/assets/144008863/ff16bf14-ca12-459a-8b9a-f4e3d142e5c4">
 
 ### button
-<img width="675" alt="Scherm­afbeelding 2024-03-25 om 10 53 29" src="https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/assets/144008863/6ab185f1-9249-4905-86a7-ae891f93e503">
-
-<img width="479" alt="Scherm­afbeelding 2024-03-25 om 11 16 20" src="https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/assets/144008863/b526eada-ae50-43c7-af32-a14e9635a7e9">
 
 <img width="481" alt="Scherm­afbeelding 2024-03-25 om 11 15 45" src="https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/assets/144008863/43e3b22f-1725-4a23-9588-bcbebb2f2416">
+
+<img width="479" alt="Scherm­afbeelding 2024-03-25 om 11 16 20" src="https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/assets/144008863/b526eada-ae50-43c7-af32-a14e9635a7e9">
 
 ### CSS
 
