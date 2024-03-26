@@ -2,11 +2,11 @@
 
 Ik heb de html en css getest op de website van can I use
 
-### HTML
-
-### Input 
+## HTML
 
 <img width="474" alt="Scherm­afbeelding 2024-03-26 om 07 56 25" src="https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/assets/144008863/1182f163-4a73-45b9-8eb7-fd8eb3674aab">
+
+### Input 
 
 * Dit html element word ondersteund door de vrijwel alle browsers. Voor sommige browser is er geen informatie, zoals bij opera mini, uc browsers for mini, QQ Browser, Baidu Browser en KaiOS.
 
@@ -30,4 +30,4 @@ Ik heb de html en css getest op de website van can I use
 
 <img width="479" alt="Scherm­afbeelding 2024-03-25 om 11 16 20" src="https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/assets/144008863/b526eada-ae50-43c7-af32-a14e9635a7e9">
 
-### CSS
+## CSS
