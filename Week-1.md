@@ -4,12 +4,13 @@ Ik heb de html en css getest op de website van can I use
 
 ### HTML
 
-### input
-<img width="661" alt="Scherm­afbeelding 2024-03-25 om 10 44 16" src="https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/assets/144008863/3a64b5e0-b75c-4ea9-86e5-2debdd29e3ce">
+### Input 
 
-<img width="675" alt="Scherm­afbeelding 2024-03-25 om 10 53 29" src="https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/assets/144008863/ff16bf14-ca12-459a-8b9a-f4e3d142e5c4">
+<img width="474" alt="Scherm­afbeelding 2024-03-26 om 07 56 25" src="https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/assets/144008863/1182f163-4a73-45b9-8eb7-fd8eb3674aab">
 
-### button
+Dit html element word ondersteund door de vrijwel alle browsers. Alleen sommige oudere versies niet, waar rekening mee gehouden moet worden is dat de input in een formulier moet zitten met een action atribute.
+
+### Button
 
 <img width="481" alt="Scherm­afbeelding 2024-03-25 om 11 15 45" src="https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/assets/144008863/43e3b22f-1725-4a23-9588-bcbebb2f2416">
 
