@@ -30,16 +30,4 @@ Ik heb de html en css getest op de website van can I use
 
 <img width="479" alt="Scherm­afbeelding 2024-03-25 om 11 16 20" src="https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/assets/144008863/b526eada-ae50-43c7-af32-a14e9635a7e9">
 
-
 ### CSS
-
-### flex box
-<img width="483" alt="Scherm­afbeelding 2024-03-25 om 11 18 35" src="https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/assets/144008863/635f8f9c-df1f-4f7d-848e-2053ab256d97">
-
-### transition
-<img width="484" alt="Scherm­afbeelding 2024-03-25 om 10 57 06" src="https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/assets/144008863/8e2966ce-fcb5-4c83-960f-7e5e128a2e78">
-
-### z-index
-<img width="486" alt="Scherm­afbeelding 2024-03-25 om 10 59 12" src="https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/assets/144008863/6a2d2e79-3e0f-4df4-a6be-58af220da3f2">
-
-
