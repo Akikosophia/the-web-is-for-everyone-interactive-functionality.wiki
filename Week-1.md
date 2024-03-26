@@ -24,7 +24,7 @@ Ik heb de html en css getest op de website van can I use
 
 * Een andere optie om een button te maken is door een <a> tag te gebruiken en die om te laten stijlen naar een button 
 
-<img width="721" alt="Scherm­afbeelding 2024-03-26 om 11 10 44" src="https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/assets/144008863/1401af86-fd99-4219-ba25-ea3029ea9b94">
+<img width="714" alt="Scherm­afbeelding 2024-03-26 om 11 27 44" src="https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/assets/144008863/1cbc132b-0a66-4ec5-87f0-923cdf6e5b96">
 
 <img width="481" alt="Scherm­afbeelding 2024-03-25 om 11 15 45" src="https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/assets/144008863/43e3b22f-1725-4a23-9588-bcbebb2f2416">
 
