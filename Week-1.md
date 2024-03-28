@@ -32,6 +32,9 @@ Ik heb de html en css getest op de website van can I use
 
 ### CSS
 
+<img width="705" alt="Scherm­afbeelding 2024-03-27 om 09 48 10" src="https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/assets/144008863/43395deb-20b8-4586-a6aa-78fc32846dcf">
+
+<img width="691" alt="Scherm­afbeelding 2024-03-27 om 09 48 02" src="https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/assets/144008863/0d114b50-f4ea-4da3-811a-35b0d5cd8041">
 
 
 
