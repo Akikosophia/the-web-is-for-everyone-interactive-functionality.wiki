@@ -30,21 +30,4 @@ Nieuwe wireflow van de interactie met de states
 ### Vrijdag 22 maart
 
 
-### Week 2
-
-
-
-### Maandag 
-
-
-
-### Dinsdag
-
-
-
-### Woensdag
-
-
-
-### Donderdag 
 
