@@ -1,13 +1,8 @@
 
-[Week 1](https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/wiki/Week-1)
-
-
 ### Maandag 18 maart
 
 ### Analyseren: User stories
 Vandaag hebben wij alle user stories die er waren in ons project geplaatst.
-
-
 
 ### Ontwerpen: Schetsen van POST data 
 
