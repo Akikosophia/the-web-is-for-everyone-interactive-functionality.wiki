@@ -7,7 +7,9 @@ Deze heb ik nu op een andere plek geplaatst. Ik was alleen niet toegekomen om be
 
 De website ziet er goed uit, goed dat ik de zoekbalk heb toegevoegd buiten de sidebar!
 
-Bij de detail pagina nog wat toevoegen:
+De rondingen om de boeken is een leuke toevoeging
+
+Bij de detail pagina nog wat extra buttons toevoegen:
 * Favorieten, reserveringen.
 
 
