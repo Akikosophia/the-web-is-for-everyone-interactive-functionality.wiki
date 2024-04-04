@@ -25,9 +25,26 @@ Nieuwe wireflow van de interactie met de states
 
 <img src="https://github.com/Akikosophia/server-side-rendering-server-side-website/assets/144008863/41ef669d-fa3e-4506-a3d1-dcbf6f6ceafa" width="400" height="300">
 
-
 ### Donderdag 21 maart
 
 ### Vrijdag 22 maart
 
+
+### Week 2
+
+
+
+### Maandag 
+
+
+
+### Dinsdag
+
+
+
+### Woensdag
+
+
+
+### Donderdag 
 
