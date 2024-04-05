@@ -27,6 +27,14 @@ Nieuwe wireflow van de interactie met de states
 
 ### Donderdag 21 maart
 
+Bouwen:
+
+[EJS : ](https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/blob/4669f921b9c196998ea2c33f2de7c414957d8b22/views/detail.ejs#L13-L19)
+
+[EJS : Leeslijst pagina](https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/blob/4669f921b9c196998ea2c33f2de7c414957d8b22/views/leeslijst.ejs#L7-L17)
+
+[Server ](https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/blob/4669f921b9c196998ea2c33f2de7c414957d8b22/server.js#L111-L143)
+
 ### Vrijdag 22 maart
 
 
