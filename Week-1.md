@@ -31,9 +31,15 @@ Bouwen:
 
 [EJS: detail pagina](https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/blob/4669f921b9c196998ea2c33f2de7c414957d8b22/views/detail.ejs#L13-L29)
 
+Hier heb ik een formulier gemaakt met daarin een button waarmee je het item (boek) kunt opslaan in je leeslijst
+
 [EJS : Leeslijst pagina](https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/blob/4669f921b9c196998ea2c33f2de7c414957d8b22/views/leeslijst.ejs#L7-L17)
 
+Hier heb ik een foreach loop gemaakt met een lijst zodat de bewaarde boeken in deze lijst worden opgeslagen
+
 [Server ](https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/blob/4669f921b9c196998ea2c33f2de7c414957d8b22/server.js#L111-L143)
+
+Hier definieer ik de leeslijst en maak ik een lege lijst aan,
 
 ### Integreren: [Website oba](https://alert-crab-dungarees.cyclic.app/)
 
