@@ -27,7 +27,7 @@ Nieuwe wireflow van de interactie met de states
 
 ### Donderdag 21 maart
 
-Bouwen:
+### Bouwen: Coderen van de interactie
 
 [EJS: detail pagina](https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/blob/4669f921b9c196998ea2c33f2de7c414957d8b22/views/detail.ejs#L13-L29)
 
