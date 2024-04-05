@@ -39,7 +39,7 @@ Hier heb ik een foreach loop gemaakt met een lijst zodat de bewaarde boeken in d
 
 [Server ](https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/blob/4669f921b9c196998ea2c33f2de7c414957d8b22/server.js#L111-L143)
 
-Hier definieer ik de leeslijst en maak ik een lege lijst aan,
+Hier definieer ik de leeslijst en maak ik een lege lijst aan, ik maak een route voor de post om de data te versturen en ik maak een route voor de get op de data op te halen.
 
 ### Integreren: [Website oba](https://alert-crab-dungarees.cyclic.app/)
 
