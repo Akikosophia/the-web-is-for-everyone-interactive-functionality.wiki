@@ -29,7 +29,7 @@ Nieuwe wireflow van de interactie met de states
 
 Bouwen:
 
-[EJS : ](https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/blob/4669f921b9c196998ea2c33f2de7c414957d8b22/views/detail.ejs#L13-L19)
+[EJS: detail pagina](https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/blob/4669f921b9c196998ea2c33f2de7c414957d8b22/views/detail.ejs#L13-L29)
 
 [EJS : Leeslijst pagina](https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/blob/4669f921b9c196998ea2c33f2de7c414957d8b22/views/leeslijst.ejs#L7-L17)
 
