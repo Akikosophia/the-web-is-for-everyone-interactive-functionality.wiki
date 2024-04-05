@@ -35,6 +35,8 @@ Bouwen:
 
 [Server ](https://github.com/Akikosophia/the-web-is-for-everyone-interactive-functionality/blob/4669f921b9c196998ea2c33f2de7c414957d8b22/server.js#L111-L143)
 
+Integreren: 
+
 ### Vrijdag 22 maart
 
 
