@@ -1,5 +1,10 @@
 ### Maandag 25 maart
 
+### Analyseren
+
+### Ontwerpen
+
+### Bouwen
 
 
 ### Dinsdag 26 maart
